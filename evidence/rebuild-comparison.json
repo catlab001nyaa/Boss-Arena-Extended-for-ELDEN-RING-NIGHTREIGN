@@ -1,0 +1,181 @@
+{
+  "NRForge.dll": {
+    "release": {
+      "sha256": "F1DC2B9F6AE651BCC7AFAEEDC9067D8870E94332112E309FF9DC7D61C6EA6DAF",
+      "bytes": 25600,
+      "mvid": "BBA35C22-3E6B-4AAB-81C9-0F4BC7B400ED",
+      "timestamp": 1796774786,
+      "fixed_sha256": "E33F4C8D9A05023130D17F1CD4D7884D782C1EACAFB078387AFA81E9A0B64DD6",
+      "fixed_bytes": 25544,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x499e",
+          36,
+          "MVID text in generated type name"
+        ],
+        [
+          "0x5038",
+          16,
+          "Module.Mvid"
+        ]
+      ]
+    },
+    "rebuild_A": {
+      "sha256": "3F96C535D8A801330A95D8DD81F120D9854BDEE096C4E066A4493E1EF1D3AA15",
+      "bytes": 25600,
+      "mvid": "36C40FB8-1646-44B9-8A65-7DC9A0C35FCD",
+      "timestamp": 1797488021,
+      "fixed_sha256": "E33F4C8D9A05023130D17F1CD4D7884D782C1EACAFB078387AFA81E9A0B64DD6",
+      "fixed_bytes": 25544,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x499e",
+          36,
+          "MVID text in generated type name"
+        ],
+        [
+          "0x5038",
+          16,
+          "Module.Mvid"
+        ]
+      ],
+      "different_bytes": 48
+    },
+    "rebuild_B": {
+      "sha256": "F2319CDD4049E1F9E4A158459FB5BB4AF292B47CE69B4D44B39D6E43FE0A713C",
+      "bytes": 25600,
+      "mvid": "F39C5E47-71B9-4778-878D-6155A8267297",
+      "timestamp": 1797488022,
+      "fixed_sha256": "E33F4C8D9A05023130D17F1CD4D7884D782C1EACAFB078387AFA81E9A0B64DD6",
+      "fixed_bytes": 25544,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x499e",
+          36,
+          "MVID text in generated type name"
+        ],
+        [
+          "0x5038",
+          16,
+          "Module.Mvid"
+        ]
+      ],
+      "different_bytes": 48
+    },
+    "method_IL_equal": 94,
+    "refs": [
+      "mscorlib 4.0.0.0",
+      "System.Web.Extensions 4.0.0.0",
+      "System 4.0.0.0",
+      "System.Core 4.0.0.0"
+    ],
+    "pinvoke": [
+      "kernel32!VirtualQuery"
+    ]
+  },
+  "NRForgeHost.dll": {
+    "release": {
+      "sha256": "9A8EB545E0F6975ABF26F8EE8277EE34E0D478AA10657C4DC9A9A60AC690FC64",
+      "bytes": 3072,
+      "mvid": "5DEB7AA2-2DAB-44B3-8A0C-57E055E70FEC",
+      "timestamp": 1796713023,
+      "fixed_sha256": "995218BE09DD8F2CC11C0BD72DCF9620C2954626AEAC9E0AFE6D78BBCD66EC8F",
+      "fixed_bytes": 3048,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x5f8",
+          16,
+          "Module.Mvid"
+        ],
+        [
+          "0x80c",
+          4,
+          "Export timestamp"
+        ]
+      ]
+    },
+    "rebuild_A": {
+      "sha256": "87D9D99DF1B13D620614833C5C1F8DE5D34010DDD946FE0C99E0DC8FCCCC6F91",
+      "bytes": 3072,
+      "mvid": "C21B6DD3-B28F-4E26-B977-64D9D7F0F4F9",
+      "timestamp": 1797488021,
+      "fixed_sha256": "995218BE09DD8F2CC11C0BD72DCF9620C2954626AEAC9E0AFE6D78BBCD66EC8F",
+      "fixed_bytes": 3048,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x5f8",
+          16,
+          "Module.Mvid"
+        ],
+        [
+          "0x80c",
+          4,
+          "Export timestamp"
+        ]
+      ],
+      "different_bytes": 22
+    },
+    "rebuild_B": {
+      "sha256": "614A5B10671AD29EB85642ABDA4F081DBAEB62D692A6B39D295A5AB280DDC4B6",
+      "bytes": 3072,
+      "mvid": "10E0F6AB-4A99-491E-BC08-3818BAD85110",
+      "timestamp": 1797488022,
+      "fixed_sha256": "995218BE09DD8F2CC11C0BD72DCF9620C2954626AEAC9E0AFE6D78BBCD66EC8F",
+      "fixed_bytes": 3048,
+      "fields": [
+        [
+          "0x88",
+          4,
+          "COFF timestamp"
+        ],
+        [
+          "0x5f8",
+          16,
+          "Module.Mvid"
+        ],
+        [
+          "0x80c",
+          4,
+          "Export timestamp"
+        ]
+      ],
+      "different_bytes": 22
+    },
+    "method_IL_equal": 1,
+    "refs": [
+      "mscorlib 0.0.0.0"
+    ],
+    "pinvoke": []
+  },
+  "archive": {
+    "sha256": "2CF214802932DB572EE86738CE654711D5FF44ACE2B494098510A8A5EB2778E8",
+    "bytes": 63470383,
+    "files": 74,
+    "manifest_entries": 73
+  }
+}
